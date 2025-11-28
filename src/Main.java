@@ -21,9 +21,12 @@ public class Main{
             case "/":
                 r=primo/secondo;
                 break;
-                case "*":
+            case "*":
                     r=primo*secondo;
                     break;
+            case "%":
+                r=primo%secondo;
+                break;
         }
         System.out.println("Risultato: " + r);
     }
